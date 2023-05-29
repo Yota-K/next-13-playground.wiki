@@ -13,8 +13,8 @@
 ```js
 // next.config.js
 module.exports = {
-   // SSR Streamingを利用するための設定
-  // React18のSuspenseとHTTP streamingのサポートを受けることができる
+  // SSR Streamingを利用するための設定
+ // React18のSuspenseとHTTP streamingのサポートを受けることができる
   experimental: {
     concurrentFeatures: true,
   },
