@@ -7,6 +7,7 @@
 ## SSR Streaming を使うと何が解決できるのか？
 
 ## SSR Streamingの使い方
+Suspenseが必要なので、React18系が必須です。
 
 **next.config.js**
 
@@ -16,6 +17,22 @@ module.exports = {
   experimental: {
     concurrentFeatures: true,
   },
+}
+```
+
+```tsx
+import { Suspense } from 'react';
+
+export default function Home() {
+  return (
+    <Container>
+      <NavBar />
+      <SideBar />
+      <Suspense fallback={<Spinner />}>
+	<Comments />
+      </Suspense>
+    </Container>
+  )
 }
 ```
 
