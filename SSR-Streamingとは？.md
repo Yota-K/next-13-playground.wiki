@@ -14,11 +14,15 @@ Suspenseが必要なので、React18系が必須です。
 ```js
 // next.config.js
 module.exports = {
+   // SSR Streamingを利用するための設定
+  // React18のSuspenseとHTTP streamingのサポートを受けることができる
   experimental: {
     concurrentFeatures: true,
   },
 }
 ```
+
+React18で使用可能になったSuspenseを使うだけで、DataFetchが完了しないとHTMLが返却されないという問題に対応することができます。
 
 ```tsx
 import { Suspense } from 'react';
