@@ -7,7 +7,6 @@
 ## SSR Streaming を使うと何が解決できるのか？
 
 ## SSR Streamingの使い方
-Suspenseが必要なので、React18系が必須です。
 
 **next.config.js**
 
